@@ -1,154 +1,342 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>Desiree Pelletier</title>
-        <meta charset="utf-8">
-        <meta name="description" content="Desiree Pelletier is a software engineer based out of New England with a background in systems engineering and data analytics.">
-        <meta name="keyword" content="portfolio, python, developer, engineer">
-        <meta name="google-site-verification" content="zya1CRkMRdwpHD1H0VfzNyGDPbAG79ulrUcOZ0f2WkI">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
-        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
-        <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
-        <link rel="stylesheet" href="style.css" >
-        <script>
-            // Create doggos
-            var doggoString = "";
-            for(var i = 0; i < 8; i++){
-                doggoString += '<img class="doggo_img" src="images/ninja-dog.jpg" alt="ninja_picture">'
-            }
-            $(document).ready(function(){
-                // Get the modal
-                var modal = document.getElementById("myModal");
-                // Get the <span> element that closes the modal
-                var span = document.getElementsByClassName("close")[0];
-                // When the user clicks on <span> (x), close the modal
-                span.onclick = function() {
-                    modal.style.display = "none";
-                }
-                // When the user clicks anywhere outside of the modal, close it
-                window.onclick = function(event) {
-                    if (event.target == modal) {
-                        modal.style.display = "none";
-                    }
-                }
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desiree Pelletier — Site Reliability Engineer</title>
+  <meta
+    name="description"
+    content="Site Reliability Engineer specializing in capacity engineering, Kubernetes infrastructure, Go/Python automation, and resilient distributed systems."
+  />
 
-                // $(".modal").show();
+  <!-- Favicons (preserved from existing repo structure) -->
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png" />
 
-                $(".doggo").append(doggoString);
-            
-                $(".doggo_img").click(function(){
-                    $(this).hide("slow");
-                })
-            
-                $("#restoreBtn").click(function(){
-                    $(".doggo_img").show();
-                })
-                $("#exitBtn").click(function(){
-                    $(".modal").hide();
-                })
-            })
-        </script>
-    </head>
-    <body>
-        <nav class="navbar navbar-expand-sm bg-dark navbar-dark sticky-top">
-            <div class="container-fluid">
-                <span class="navbar-brand mb-0 h1">Desiree Pelletier</span>
-                <div class="navbar-nav">
-                    <a class="nav-link active" aria-current="page" href="index.html">About</a>
-                    <a class="nav-link" href="projects.html">Projects</a>
-                    <!-- <a class="nav-link" href="experience.html">Experience</a> -->
-                    <!-- <a class="nav-link" href="contact.html">Contact</a> -->
-                    <!-- <form method="get" action="media/Desiree Pelletier Resume.pdf" target="_blank"> -->
-                        <!-- <button class="btn btn-outline-light" type="submit">Download CV</button>
-                    </form> -->
-                </div>
-            </div>
-        </nav>
-        <div class="container p-5 text-center" style="background-color: white;">
-            <div class="row p-2 d-flex justify-content-evenly">
-                <h1>Hey there, I'm Desiree Pelletier &#128075;</h1>
-                <h3>Software Engineer</h3>
-                <h5 class="fst-italic">AWS Certified Solutions Architect - Associate</h5>
-            </div>
-            <div class="row p-2 d-flex justify-content-evenly">
-                <div class="col-md-6">
-                <div id="carouselExampleIndicators" class="carousel carousel-dark slide" data-bs-ride="carousel">
-                    <div class="carousel-indicators">
-                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
-                    </div>
-                    <div class="carousel-inner">
-                        <div class="carousel-item active" data-bs-interval="50000">
-                            <div class="d-flex flex-column justify-content-center align-middle m-5">
-                                <h2>Who I Am</h2>
-                                <p class="m-3">I am an emerging Site Reliability Engineer with a strong background in software development and a desire for solving complex challenges. I hold a Bachelor’s in Applied Mathematics and certifications as an AWS Solutions Architect and Full Stack Developer. With hands-on experience in AWS, Kubernetes, and Terraform, I'm dedicated to designing scalable, reliable systems and simplifying processes through automation. </p>   
-                            </div>                         
-                        </div>
-                        <div class="carousel-item" data-bs-interval="20000">
-                            <div class="d-flex flex-column justify-content-center align-middle m-5">
-                                <h2>What I'm Doing Now</h2>
-                                <p class="m-3">I'm diving into new material and expanding my knowledge in areas relating to backend development, cloud solutions architecture, and DevOps.</p>
-                            </div>                        
-                        </div>
-                        <div class="carousel-item" data-bs-interval="20000">
-                            <div class="d-flex flex-column justify-content-center align-middle m-5">
-                                <h2>Where I'd Like to Go</h2>
-                                <p class="m-3">I'd love to find a position with a company in which I can contribute to a meaningful cause while surrounded by a passionate team with a culture that nurtures knowledge sharing and growth. </p>
-                            </div>                        
-                        </div>
-                    </div>
-                    <button class="carousel-control-prev justify-content-start" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="carousel-control-next justify-content-end" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
-                </div>
-                </div>
-            </div>
-            <div class="row p-5 d-flex justify-content-center">
-                <h2 style="margin-bottom: 20px;">Skills</h2>
-                <img class="skills" src="images/python.png" alt="python_icon">
-                <img class="skills" src="images/fastapi.svg" alt="django_icon">
-                <img class="skills" src="images/mysql.png" alt="mysql_icon">
-                <img class="skills" src="images/github.png" alt="github_icon">
-                <img class="skills" src="images/django.png" alt="django_icon">
-                <img class="skills" src="images/JavaScript.png" alt="JavaScript_icon">
-                <img class="skills" src="images/bootstrap.png" alt="bootstrap_icon">
-                <!-- <img class="skills" src="images/HTML.png" alt="HTML_icon"> -->
-                <!-- <img class="skills" src="images/CSS.png" alt="CSS_icon"> -->
-                <!-- <img class="skills" src="images/jQuery.png" alt="jQuery_icon"> -->
-                <!-- <img class="skills" src="images/sqlite.png" alt="sqlite_icon"> -->
-                <div>
-                    <img class="other-skills" src="images/linux.png" alt="linux_icon">
-                    <img class="other-skills" src="images/flask.png" alt="django_icon">
-                    <img class="more-skills" src="images/aws.png" alt="aws_icon">
-                </div>
-            </div>
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Desiree Pelletier</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#architecture">Capabilities</a>
+        <a href="#background">Background</a>
+        <a
+          href="https://github.com/dpelli"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-pill"
+        >
+          GitHub ↗
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">// SITE RELIABILITY &amp; CAPACITY ENGINEERING</p>
+        <h1>
+          Desiree Pelletier<br />
+          <span class="accent-gradient">Site Reliability Engineer</span>
+        </h1>
+        <p class="hero-summary">
+          Engineering resilient cloud infrastructure, automated capacity workflows, and
+          high-concurrency backend tooling. Combining production SRE practices with an
+          Applied Mathematics background to build observable, predictable systems.
+        </p>
+
+        <div class="pill-row" aria-label="Core Focus Areas">
+          <span class="pill">Capacity Engineering @ Elastic</span>
+          <span class="pill">Kubernetes</span>
+          <span class="pill">Go &amp; Python</span>
+          <span class="pill">AWS, GCP &amp; Azure</span>
+          <span class="pill">Terraform &amp; GitOps</span>
         </div>
-        <div id="myModal" class="modal">
-            <div class="modal-dialog modal-dialog-centered modal-xl">
-                <div class="modal-content shadow-lg p-3 mb-5 bg-body rounded">
-                    <div class="modal-header">
-                        <button type="button" class="btn-close close" data-bs-dismiss="modal" aria-label="Close"></button>
-                    </div>
-                    <div class="modal-body">
-                        <div class="container p-5 d-flex flex-wrap justify-content-center doggo"></div>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" id="exitBtn" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                        <button type="button" id="restoreBtn" class="btn btn-info">Bring em back!</a>
-                    </div>
-                </div>
-            </div>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Systems</a>
+          <a
+            href="https://github.com/dpelli"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            github.com/dpelli
+          </a>
         </div>
-    </body>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">// FEATURED SYSTEMS &amp; SOFTWARE</p>
+          <h2>Production-Minded Engineering Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Wetlands Determination (WLD) -->
+          <article class="card project-card">
+            <div class="card-top">
+              <div>
+                <div class="project-meta">
+                  <span class="status-dot"></span>
+                  <span>Live PWA • Go / WebAssembly</span>
+                </div>
+                <h3>Wetlands Determination (WLD)</h3>
+                <p class="project-subtitle">
+                  Offline-first USACE field determination &amp; calculation engine
+                </p>
+              </div>
+
+              <!-- Mini Architecture Schematic -->
+              <svg
+                class="arch-thumb"
+                viewBox="0 0 180 84"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-label="WLD client-side Go WebAssembly architecture schematic"
+              >
+                <rect x="6" y="24" width="46" height="36" rx="5" stroke="#263342" fill="#0f1620" />
+                <text x="29" y="40" text-anchor="middle" fill="#cbd5e1" font-size="7" font-family="JetBrains Mono, monospace">React UI</text>
+                <text x="29" y="50" text-anchor="middle" fill="#64748b" font-size="6" font-family="JetBrains Mono, monospace">Offline</text>
+
+                <path d="M52 42H68" stroke="#10b981" stroke-width="1.2" />
+                <rect x="68" y="18" width="52" height="48" rx="5" stroke="#10b981" stroke-opacity="0.6" fill="#0f1b1d" />
+                <text x="94" y="38" text-anchor="middle" fill="#34d399" font-size="7" font-family="JetBrains Mono, monospace">Go Engine</text>
+                <text x="94" y="49" text-anchor="middle" fill="#94a3b8" font-size="6" font-family="JetBrains Mono, monospace">.wasm</text>
+
+                <path d="M120 42H134" stroke="#06b6d4" stroke-width="1.2" />
+                <rect x="134" y="24" width="40" height="36" rx="5" stroke="#263342" fill="#0f1620" />
+                <text x="154" y="40" text-anchor="middle" fill="#cbd5e1" font-size="6.5" font-family="JetBrains Mono, monospace">JSON</text>
+                <text x="154" y="50" text-anchor="middle" fill="#64748b" font-size="6" font-family="JetBrains Mono, monospace">Ref Data</text>
+              </svg>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag tag-accent">Go</span>
+              <span class="tag tag-accent">WebAssembly</span>
+              <span class="tag">React</span>
+              <span class="tag">Vite</span>
+              <span class="tag">PWA</span>
+              <span class="tag">GitHub Actions</span>
+            </div>
+
+            <p class="project-desc">
+              Replaced a complex macro-enabled environmental workbook with a zero-backend
+              field application. Compiles a deterministic Go rules engine (soil indicators,
+              Munsell color matching, hydrology, and hydrophytic vegetation logic) directly
+              to WebAssembly for sub-millisecond evaluation without cell connectivity.
+            </p>
+
+            <ul class="highlights">
+              <li>Unit-tested domain logic in Go (<code>internal/engine</code>) cross-compiled to WASM</li>
+              <li>Bundled regional plant, subregion, and Munsell datasets for full offline operation</li>
+              <li>Automated static build and custom-domain deployment via GitHub Actions</li>
+            </ul>
+
+            <div class="card-footer">
+              <a
+                href="https://wetland.anonie.us/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-link"
+              >
+                Live App (wetland.anonie.us) →
+              </a>
+              <a
+                href="https://github.com/dpelli/wld"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-link muted-link"
+              >
+                Source Code ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Real-Time Polls Service -->
+          <article class="card project-card">
+            <div class="card-top">
+              <div>
+                <div class="project-meta">
+                  <span class="status-dot cyan"></span>
+                  <span>Concurrent Backend • Go / SSE</span>
+                </div>
+                <h3>Real-Time Polls Service</h3>
+                <p class="project-subtitle">
+                  Event-driven anonymous polling service with live stream updates
+                </p>
+              </div>
+
+              <!-- Mini Architecture Schematic -->
+              <svg
+                class="arch-thumb"
+                viewBox="0 0 180 84"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-label="Polls service SSE and SQL architecture schematic"
+              >
+                <rect x="6" y="24" width="44" height="36" rx="5" stroke="#263342" fill="#0f1620" />
+                <text x="28" y="40" text-anchor="middle" fill="#cbd5e1" font-size="6.5" font-family="JetBrains Mono, monospace">Clients</text>
+                <text x="28" y="50" text-anchor="middle" fill="#06b6d4" font-size="6" font-family="JetBrains Mono, monospace">SSE Stream</text>
+
+                <path d="M50 42H66" stroke="#06b6d4" stroke-width="1.2" />
+                <rect x="66" y="18" width="54" height="48" rx="5" stroke="#06b6d4" stroke-opacity="0.6" fill="#0e1922" />
+                <text x="93" y="38" text-anchor="middle" fill="#38bdf8" font-size="7" font-family="JetBrains Mono, monospace">Go API</text>
+                <text x="93" y="49" text-anchor="middle" fill="#94a3b8" font-size="6" font-family="JetBrains Mono, monospace">/metrics</text>
+
+                <path d="M120 42H134" stroke="#10b981" stroke-width="1.2" />
+                <rect x="134" y="24" width="40" height="36" rx="5" stroke="#263342" fill="#0f1620" />
+                <text x="154" y="40" text-anchor="middle" fill="#cbd5e1" font-size="6.5" font-family="JetBrains Mono, monospace">SQL DB</text>
+                <text x="154" y="50" text-anchor="middle" fill="#64748b" font-size="6" font-family="JetBrains Mono, monospace">Migrations</text>
+              </svg>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag tag-accent">Go</span>
+              <span class="tag tag-accent">Server-Sent Events</span>
+              <span class="tag">SQL Migrations</span>
+              <span class="tag">Prometheus</span>
+              <span class="tag">Docker Compose</span>
+              <span class="tag">Embedded Assets</span>
+            </div>
+
+            <p class="project-desc">
+              Lightweight, single-binary polling application engineered for low-overhead
+              deployments and instant vote propagation. Streams live tally updates over
+              Server-Sent Events (SSE) without WebSocket complexity or external message brokers.
+            </p>
+
+            <ul class="highlights">
+              <li>Dedicated SSE broadcast handlers (<code>handlers_sse.go</code>) with custom middleware</li>
+              <li>Embedded frontend assets and versioned SQL schema migrations in a single binary</li>
+              <li>Built-in operational telemetry (<code>internal/metrics</code>) and containerized Compose stack</li>
+            </ul>
+
+            <div class="card-footer">
+              <a
+                href="https://github.com/dpelli"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-link"
+              >
+                View on GitHub →
+              </a>
+              <span class="card-note">Single-Binary Go Service</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities & Stack Section -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">// INFRASTRUCTURE &amp; OBSERVABILITY</p>
+          <h2>Core Technical Stack</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="card stack-card">
+            <h3>Cloud &amp; Orchestration</h3>
+            <p>
+              Kubernetes, AWS (S3, Route 53, IAM, CodePipeline), GCP, Docker, Linux systems
+              administration, and declarative GitOps workflows.
+            </p>
+          </div>
+
+          <div class="card stack-card">
+            <h3>Systems &amp; Automation</h3>
+            <p>
+              Go, Python, Bash, Terraform, REST &amp; SSE services, WebAssembly compilation,
+              and CI/CD pipelines via GitHub Actions.
+            </p>
+          </div>
+
+          <div class="card stack-card">
+            <h3>Telemetry &amp; Data</h3>
+            <p>
+              Elasticsearch, Kibana, Prometheus metrics instrumentation, capacity modeling,
+              PostgreSQL, MySQL, and SQLite.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Background Section -->
+    <section id="background" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">// EXPERIENCE &amp; EDUCATION</p>
+          <h2>Background</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="card timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h3>Site Reliability Engineer — Capacity</h3>
+                <p class="org">Elastic</p>
+              </div>
+              <span class="mono-badge">May 2025 — Present</span>
+            </div>
+            <p>
+              Focused on cloud infrastructure reliability, capacity engineering, and internal
+              automation tooling supporting distributed search and observability workloads.
+            </p>
+          </div>
+
+          <div class="card timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h3>B.S. in Applied Mathematics</h3>
+                <p class="org">Engineering Physics &amp; Analytical Foundations</p>
+              </div>
+              <span class="mono-badge">Degree</span>
+            </div>
+            <p>
+              Built on interdisciplinary coursework across ocean and civil engineering—covering
+              calculus, differential equations, physics, fluid dynamics, statics, and
+              dynamics—before transitioning into software and systems engineering post-graduation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Desiree Pelletier • Massachusetts</p>
+      <div class="footer-links">
+        <a href="https://github.com/dpelli" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/desiree-pelletier/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span class="deploy-note">Static HTML/CSS • AWS S3 &amp; CodePipeline</span>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>
-
